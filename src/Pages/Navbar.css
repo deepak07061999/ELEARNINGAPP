@@ -1,0 +1,94 @@
+.navbar {
+  height: 70px;
+  background: #0b0f14;
+  color: #f1f5f9;
+  border-bottom: 1px solid rgba(134, 239, 172, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1010;
+  width: 100%;
+}
+
+.navbar .nav-link {
+  color: #cbd5e1;
+}
+
+.navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+/* Ensure badges are visible in navbar */
+.navbar .badge {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Ensure warning badge works */
+.badge.text-bg-warning {
+  background-color: #f59e0b !important;
+  color: #ffffff !important;
+}
+
+/* Primary button style */
+.btn-outline-light {
+  color: #e4e9f0;
+  border-color: #52525b;
+}
+
+.btn-outline-light:hover {
+  color: #ffffff;
+  border-color: #7c2d12;
+}
+
+/* Hover animation for navbar buttons */
+.navbar .btn-outline-light:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16) !important;
+}
+
+.navbar .btn-outline-light:active {
+  transform: translateY(0);
+}
+
+/* ANIMATED LOGO */
+.navbar-logo {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #ec4899, #f97316);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+  animation: pulseLogo 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseLogo {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+  }
+  100% {
+    transform: scale(1.06);
+    box-shadow: 0 8px 20px rgba(236, 72, 153, 0.45);
+  }
+}
+
+@keyframes pulseUpgrade {
+  0% {
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.35);
+  }
+  100% {
+    box-shadow: 0 6px 18px rgba(59, 130, 246, 0.5);
+  }
+}
+
+.navbar input::placeholder {
+  color: rgba(255,255,255,0.7);
+}

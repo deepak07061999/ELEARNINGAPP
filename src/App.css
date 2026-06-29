@@ -1,38 +1,299 @@
-.App {
-  text-align: center;
+/* 1. Dark theme variables */
+:root {
+  --bg: #0b0f14;
+  --bg-alt: #1a102a;
+  --card: #1f2937;
+  --sidebar: #090c10;
+  --sidebar-hover: #1a1f29;
+  --sidebar-active: #a855f7;
+  --primary: #a855f7;
+  --primary-hover: #9333ea;
+  --secondary: #8b5cf6;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --border: rgba(255, 255, 255, 0.12);
+  --shadow: 0 10px 25px rgba(0,0,0,0.25);
+  --radius: 16px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* 2. Global reset */
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* 3. Body & root */
+/* html, body, #root {
+  margin: 0;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: #0b0f14;
+  color: #f9fafb;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+} */
+
+/* 4. Soft‑card class */
+.soft-card {
+  background: #1f2937;
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+  color: #f9fafb;
 }
 
-.App-link {
-  color: #61dafb;
+/* 5. Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #a855f7, #8b5cf6);
+  border: none;
+  border-radius: 12px;
+  color: #f9f5ff;
+  padding: 12px 18px;
+  font-weight: 600;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* 6. Remove muted appearance */
+.text-muted {
+  color: #a4b0be !important;
+  opacity: 1 !important;
+}
+
+ @keyframes dash {
+    from { stroke-dashoffset: 408; }
+    to { stroke-dashoffset: 89; }
   }
-  to {
-    transform: rotate(360deg);
+  @keyframes rotateGlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
   }
+
+/* Make ALL headings white / almost‑white in dark theme */
+/* h1, h2, h3, h4, h5, h6,
+.page-title,
+.card-header h4,
+.soft-card h4,
+.quiz-card h6,
+.lesson-number,
+.lesson-title {
+  color: #f9fafb !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3) !important;
+} */
+
+h1, h2, h3, h4, h5, h6,
+.page-title,
+.card-header h4,
+.soft-card h4,
+.lesson-number,
+.lesson-title {
+  color: #f9fafb !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3) !important;
+}
+
+.text-dark,
+.text-secondary,
+.text-muted,
+.small,
+.text-sm {
+  color: #f9fafb !important;
+}
+
+/* WARM COURSE PAGE BASE */
+body {
+  background: #fef3c7;
+}
+
+/* CARD: soft edges + warm shadow */
+.course-learn-page .card {
+  border-radius: 16px !important;
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.16) !important;
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  overflow: hidden;
+}
+
+/* CARD HEADER – warm gradient */
+.course-learn-page .card-header {
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+  border-bottom: none;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+/* HEADINGS inside card */
+.course-learn-page h1,
+.course-learn-page h2,
+.course-learn-page h3,
+.course-learn-page h4,
+.course-learn-page h5,
+.course-learn-page h6 {
+  color: #111827 !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em;
+}
+
+/* MAIN TITLE – give it a bit of “premium” air */
+.course-learn-page h3 {
+  font-size: 1.35rem !important;
+  margin-bottom: 0.25rem !important;
+}
+
+/* DESCRIPTION + LESSON TEXT – richer readability */
+.course-learn-page .card-body p {
+  color: #111827 !important;
+  line-height: 1.7 !important;
+  font-size: 1.05rem !important;
+}
+
+/* LESSON TEXT BOX – warm, soft container */
+.course-learn-page .lesson-text {
+  background: white !important;
+  border: 2px solid #fbbf24 !important;
+  border-radius: 14px !important;
+  padding: 1rem 1.25rem !important;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.08) !important;
+}
+
+/* QUIZ CARD – soft warm background */
+.course-learn-page .quiz-card {
+  background: white !important;
+  border: 2px solid #fbbf24 !important;
+  border-radius: 14px !important;
+  padding: 1rem !important;
+}
+
+/* RADIO BUTTONS – big & clickable */
+.course-learn-page .form-check-input {
+  width: 1.3rem !important;
+  height: 1.3rem !important;
+  border-width: 2px !important;
+  border-color: #f59e0b !important;
+}
+
+/* BUTTONS – soft orange, not harsh */
+.course-learn-page .btn-primary,
+.course-learn-page .btn-warning {
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+/* NAV BUTTONS – softer on hover */
+.course-learn-page .btn-outline-secondary {
+  border-color: #fbbf24 !important;
+  color: #111827 !important;
+  background: white !important;
+  border-radius: 10px !important;
+}
+
+.course-learn-page .btn-outline-secondary:hover {
+  background: rgba(245, 158, 11, 0.12) !important;
+}
+
+/* PROGRESS BAR – warm + subtle */
+.course-learn-page .progress {
+  background: #fef3c7 !important;
+  border: 1px solid #fbbf24 !important;
+  border-radius: 10px !important;
+  height: 10px !important;
+}
+
+.course-learn-page .progress-bar {
+  background: #f59e0b !important;
+  border-radius: 10px !important;
+}
+
+/* SIDEBAR LESSONS LIST – soft + inviting */
+.course-learn-page .list-group-item {
+  border: none !important;
+  border-radius: 12px !important;
+  margin: 6px 12px !important;
+  background: white !important;
+  color: #111827 !important;
+  transition: all 0.2s ease !important;
+}
+
+.course-learn-page .list-group-item:hover {
+  background: rgba(245, 158, 11, 0.08) !important;
+}
+
+/* CURRENT LESSON HIGHLIGHT – soft warm */
+.course-learn-page .bg-warning.text-dark {
+  background: rgba(245, 158, 11, 0.14) !important;
+  border: 1px solid rgba(245, 158, 11, 0.4) !important;
+  font-weight: 600 !important;
+}
+
+/* COURSE IMAGE – soft border */
+.course-learn-page .card-body img {
+  border-radius: 14px !important;
+  border: 2px solid rgba(245, 158, 11, 0.16) !important;
+}
+
+
+/* 🔥 INSTANT TEXT VISIBILITY FIX - DARK THEME */
+
+/* 1. ALL TEXT IN DARK CARDS - LIGHT & VISIBLE */
+.soft-card *,
+.card[style*="1f2937"],
+.card[style*="0f172a"],
+.list-group-item {
+  color: #f1f5f9 !important;
+}
+
+/* 2. HEAVY TITLES - WHITE WITH SHADOW */
+.soft-card h1,
+.soft-card h2,
+.soft-card h3,
+.soft-card h4,
+.soft-card h5,
+.soft-card h6,
+.card-title,
+.fw-bold {
+  color: #efebeb !important;
+  text-shadow: 0px 2px 3px rgba(0,0,0,0.5) !important;
+}
+
+/* 3. SUBTEXT - MEDIUM GRAY (PERFECT VISIBILITY) */
+.soft-card .text-muted,
+.soft-card small,
+.soft-card .card-text,
+.description {
+  color: #cbd5e1 !important;
+  opacity: 0.95 !important;
+}
+
+/* 4. LESSON LIST - DARK BACKGROUND FIX */
+.list-group-item {
+  background: rgba(30,41,59,0.9) !important;
+  border: 1px solid rgba(150, 88, 208, 0.2) !important;
+  color: #f1f5f9 !important;
+}
+
+.list-group-item .fw-semibold {
+  color: #1c2a38 !important;
+}
+
+/* 5. SUMMARY CARD - DARK + VISIBLE */
+.course-summary {
+  background: linear-gradient(145deg, #92979c, #747980) !important;
+}
+
+.course-summary small {
+  color: #292d31 !important;
+}
+
+/* 6. BUTTON TEXTS */
+.btn-outline-light {
+  color: #ccd4db !important;
+}
+
+/* 7. GLOBAL OVERRIDE FOR WHITE TEXT */
+.text-white-50,
+.text-muted {
+  color: #919cac !important;
+}
+
+/* 8. PERFECT CONTRAST FOR YOUR PURPLE */
+.text-primary {
+  color: #a855f7 !important;
 }

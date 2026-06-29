@@ -1,0 +1,189 @@
+.dashboard-page {
+  padding: 10px 0 30px;
+}
+
+.dashboard-hero {
+  background: linear-gradient(135deg, #0d6efd 0%, #6f42c1 100%);
+  color: #fff;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(13, 110, 253, 0.18);
+}
+
+.dashboard-hero .text-muted {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.dashboard-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.dashboard-stat {
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.dashboard-action-btn {
+  border-radius: 12px;
+  padding: 10px 16px;
+}
+
+.dashboard-action-btn.btn-outline-light {
+  color: #0f172a;
+  border-color: #d7dde6;
+  background: #fff;
+}
+
+.dashboard-action-btn.btn-outline-light:hover {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.dashboard-card .progress {
+  background: #edf2f7;
+}
+
+.soft-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.soft-muted {
+  color: #6c757d;
+}
+
+.glow-text {
+  text-shadow: 0 0 18px rgba(13, 110, 253, 0.2);
+}
+
+.course-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* 1. Full‑Stack E‑Learning Dashboard Enhancements */
+
+/* PROGRESS WAVE ANIMATION (Weekly Progress) */
+.progress-bar.bg-gradient {
+  animation: waveProgress 3s linear infinite;
+  background-size: 200% 100%;
+  background-clip: padding-box;
+  border-radius: 20px;
+}
+
+@keyframes waveProgress {
+  0% { background-position: 0 0; }
+  100% { background-position: 200% 0; }
+}
+
+
+/* 2. Pie‑chart style SVG (no extra JS, just visuals) */
+.card svg path[stroke="#f97316"] {
+  stroke: #f97316;
+}
+
+.card svg path[stroke="#0ea5e9"] {
+  stroke: #0ea5e9;
+}
+
+.card svg path[stroke="#10b981"] {
+  stroke: #10b981;
+}
+
+.card svg path[stroke="#8b5cf6"] {
+  stroke: #8b5cf6;
+}
+
+
+/* 3. Micro‑animated “rabbit” lesson eye‑catcher (optional) */
+.lesson-rabbit {
+  display: inline-block;
+  animation: bounceRabbit 1.2s ease-in-out infinite alternate;
+  margin-right: 6px;
+}
+
+@keyframes bounceRabbit {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-4px);
+  }
+}
+
+/* 4. Extra polish for dashboard cards (if you used soft-card) */
+.soft-card {
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  color: var(--text);
+}
+
+.glow-card {
+  position: relative;
+  background: linear-gradient(135deg, #0b1020, #111827);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.18), 0 0 28px rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glow-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #38bdf8, #8b5cf6, #f43f5e, #38bdf8);
+  background-size: 300% 300%;
+  animation: glowMove 6s linear infinite;
+  z-index: 0;
+  filter: blur(10px);
+  opacity: 0.55;
+}
+
+.glow-card::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0b1020, #111827);
+  z-index: 1;
+}
+
+.glow-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes glowMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.glow-badge {
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  color: #7dd3fc;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.12);
+}

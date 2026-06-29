@@ -1,0 +1,623 @@
+[
+  {
+    "id": 1,
+    "title": "UI/UX Design Masterclass",
+    "subtitle": "Design beautiful and user-friendly digital experiences",
+    "cat": "Design",
+    "price": 999,
+    "duration": "6 Weeks",
+    "level": "Beginner",
+    "lessons": 24,
+    "projects": 3,
+    "description": "Learn design thinking, wireframing, prototyping, and modern UI/UX workflows with practical industry-style projects.",
+    "img": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400",
+    "lessonsList": [
+      {
+        "title": "Design Thinking Basics",
+        "desc": "Understand user needs, empathy, and problem framing."
+      },
+      {
+        "title": "Wireframing in Figma",
+        "desc": "Create low‑fidelity screens and layouts."
+      },
+      {
+        "title": "Prototyping Interactions",
+        "desc": "Link screens and add basic interactions."
+      },
+      {
+        "title": "UI Design Principles",
+        "desc": "Color, spacing, typography, and alignment."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "React Full Stack Development",
+    "subtitle": "Build complete modern web applications",
+    "cat": "Dev",
+    "price": 1499,
+    "duration": "8 Weeks",
+    "level": "Intermediate",
+    "lessons": 32,
+    "projects": 4,
+    "description": "Master React, API integration, routing, state management, and frontend structure with real project-based learning.",
+    "img": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400",
+    "lessonsList": [
+      {
+        "title": "React Fundamentals",
+        "desc": "Components, JSX, props, and state."
+      },
+      {
+        "title": "React Hooks",
+        "desc": "useState, useEffect, useReducer, custom hooks."
+      },
+      {
+        "title": "React Router",
+        "desc": "Routing, nested routes, and protected pages."
+      },
+      {
+        "title": "API Integration",
+        "desc": "Fetch data, loading, and error handling."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Java Spring Boot & Microservices",
+    "subtitle": "Create scalable backend applications",
+    "cat": "Dev",
+    "price": 1999,
+    "duration": "10 Weeks",
+    "level": "Advanced",
+    "lessons": 40,
+    "projects": 5,
+    "description": "Build REST APIs, microservices, database layers, and enterprise-ready backend systems with Spring Boot.",
+    "img": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400",
+    "lessonsList": [
+      {
+        "title": "Spring Boot Basics",
+        "desc": "Project setup, dependency injection, controllers."
+      },
+      {
+        "title": "REST API Design",
+        "desc": "Controllers, DTOs, status codes, validations."
+      },
+      {
+        "title": "Spring Data JPA",
+        "desc": "Entities, repositories, and queries."
+      },
+      {
+        "title": "Microservices Intro",
+        "desc": "Decomposing apps and service communication."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Python for Data Science",
+    "subtitle": "Analyze data and build smart workflows",
+    "cat": "Data",
+    "price": 1299,
+    "duration": "7 Weeks",
+    "level": "Beginner",
+    "lessons": 28,
+    "projects": 4,
+    "description": "Learn Python fundamentals, data handling, visualization, and basic analytics used in modern data science.",
+    "img": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=400",
+    "lessonsList": [
+      {
+        "title": "Python Basics",
+        "desc": "Syntax, variables, loops, and functions."
+      },
+      {
+        "title": "Pandas for Data",
+        "desc": "DataFrames, loading CSV, filtering data."
+      },
+      {
+        "title": "Matplotlib Plots",
+        "desc": "Line charts, bar charts, and scatter plots."
+      },
+      {
+        "title": "Data Cleaning",
+        "desc": "Handling missing values and duplicates."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Digital Marketing Fundamentals",
+    "subtitle": "Grow brands through online strategies",
+    "cat": "Marketing",
+    "price": 799,
+    "duration": "5 Weeks",
+    "level": "Beginner",
+    "lessons": 20,
+    "projects": 2,
+    "description": "Understand SEO, social media marketing, content strategy, paid ads, and digital branding basics.",
+    "img": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400",
+    "lessonsList": [
+      {
+        "title": "SEO Basics",
+        "desc": "Keywords, on‑page SEO, and meta tags."
+      },
+      {
+        "title": "Social Media Strategy",
+        "desc": "Platforms, posting, and engagement."
+      },
+      {
+        "title": "Content Planning",
+        "desc": "Audience, voice, and content calendar."
+      },
+      {
+        "title": "Google Ads Intro",
+        "desc": "Campaigns, targeting, and budget."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Cloud Computing with AWS",
+    "subtitle": "Learn cloud deployment and infrastructure",
+    "cat": "Cloud",
+    "price": 1799,
+    "duration": "8 Weeks",
+    "level": "Intermediate",
+    "lessons": 30,
+    "projects": 4,
+    "description": "Explore cloud services, hosting, deployment, storage, compute, and AWS essentials for real-world apps.",
+    "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400",
+    "lessonsList": [
+      {
+        "title": "AWS Overview",
+        "desc": "Regions, accounts, IAM basics."
+      },
+      {
+        "title": "EC2 & Compute",
+        "desc": "Virtual servers and instance types."
+      },
+      {
+        "title": "S3 Storage",
+        "desc": "Buckets, objects, and static sites."
+      },
+      {
+        "title": "Deploying a Web App",
+        "desc": "Hosting a simple app on AWS."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Machine Learning A-Z",
+    "subtitle": "Understand intelligent systems and prediction",
+    "cat": "Data",
+    "price": 2499,
+    "duration": "12 Weeks",
+    "level": "Advanced",
+    "lessons": 48,
+    "projects": 6,
+    "description": "Study ML concepts, algorithms, model training, evaluation, and practical implementation from scratch.",
+    "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400",
+    "lessonsList": [
+      {
+        "title": "ML Intro",
+        "desc": "Supervised, unsupervised, and evaluation."
+      },
+      {
+        "title": "Linear Regression",
+        "desc": "Simple prediction models and metrics."
+      },
+      {
+        "title": "Classification Models",
+        "desc": "Logistic regression, K‑NN, decision trees."
+      },
+      {
+        "title": "Clustering",
+        "desc": "K‑means and grouping unlabeled data."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Cybersecurity Essentials",
+    "subtitle": "Protect systems, data, and users",
+    "cat": "Security",
+    "price": 1599,
+    "duration": "7 Weeks",
+    "level": "Intermediate",
+    "lessons": 26,
+    "projects": 3,
+    "description": "Learn security basics, threat detection, safe practices, and core cybersecurity concepts for beginners.",
+    "img": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400",
+    "lessonsList": [
+      {
+        "title": "Threats & Risks",
+        "desc": "Malware, phishing, DDoS basics."
+      },
+      {
+        "title": "Authentication & Access",
+        "desc": "Passwords, MFA, role‑based access."
+      },
+      {
+        "title": "Network Security",
+        "desc": "Firewalls, VPNs, and secure configs."
+      },
+      {
+        "title": "Security Best Practices",
+        "desc": "Updates, backups, incidents."
+      }
+    ]
+  },
+  {
+      "id": 9,
+  "title": "Graphic Design Basics",
+  "subtitle": "Create attractive visual content",
+  "cat": "Design",
+  "price": 599,
+  "duration": "4 Weeks",
+  "level": "Beginner",
+  "lessons": 18,
+  "projects": 2,
+  "description": "Explore color, typography, layout, and design principles for posters, banners, and social media graphics.",
+  "img": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400",
+    "lessonsList": [
+      {
+        "title": "Color Theory",
+        "desc": "Hue, saturation, contrast, and palettes."
+      },
+      {
+        "title": "Typography Basics",
+        "desc": "Fonts, hierarchy, and readability."
+      },
+      {
+        "title": "Layout & Composition",
+        "desc": "Grid, spacing, and visual balance."
+      },
+      {
+        "title": "Social Media Graphics",
+        "desc": "Post designs for Instagram, Facebook, etc."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Advanced SQL Database Design",
+    "subtitle": "Design efficient and reliable databases",
+    "cat": "Dev",
+    "price": 899,
+    "duration": "6 Weeks",
+    "level": "Intermediate",
+    "lessons": 22,
+    "projects": 3,
+    "description": "Learn schema design, normalization, joins, query optimization, and practical database planning skills.",
+    "img": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400",
+    "lessonsList": [
+      {
+        "title": "Schema Design",
+        "desc": "Tables, relations, keys, and constraints."
+      },
+      {
+        "title": "Normalization",
+        "desc": "1NF, 2NF, 3NF, and denormalization."
+      },
+      {
+        "title": "Complex Joins",
+        "desc": "Inner, outer, cross, self joins."
+      },
+      {
+        "title": "Performance & Indexes",
+        "desc": "WHERE, LIMIT, and index basics."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Ethical Hacking Course",
+    "subtitle": "Learn defensive security and testing",
+    "cat": "Security",
+    "price": 1899,
+    "duration": "9 Weeks",
+    "level": "Advanced",
+    "lessons": 36,
+    "projects": 4,
+    "description": "Understand ethical hacking techniques, vulnerability basics, and responsible security testing approaches.",
+    "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400",
+    "lessonsList": [
+      {
+        "title": "Reconnaissance",
+        "desc": "Scanning, enumeration, footprinting."
+      },
+      {
+        "title": "Vulnerability Assessment",
+        "desc": "Finding weaknesses and CVE basics."
+      },
+      {
+        "title": "Penetration Techniques",
+        "desc": "Exploitation and privilege escalation."
+      },
+      {
+        "title": "Reporting & Ethics",
+        "desc": "Documentation and legal boundaries."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Android App Development",
+    "subtitle": "Build mobile apps for Android devices",
+    "cat": "Mobile",
+    "price": 1399,
+    "duration": "8 Weeks",
+    "level": "Intermediate",
+    "lessons": 30,
+    "projects": 4,
+    "description": "Learn mobile UI, app structure, activity flow, and Android development fundamentals with projects.",
+    "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400",
+    "lessonsList": [
+      {
+        "title": "Android Basics",
+        "desc": "Activities, layouts, and views."
+      },
+      {
+        "title": "Navigation & Intents",
+        "desc": "Multiple screens and data passing."
+      },
+      {
+        "title": "RecyclerView",
+        "desc": "Lists, grids, and dynamic data."
+      },
+      {
+        "title": "API Integration",
+        "desc": "Calling backend from Android app."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "iOS App Development with Swift",
+    "subtitle": "Create sleek apps for Apple devices",
+    "cat": "Mobile",
+    "price": 1499,
+    "duration": "8 Weeks",
+    "level": "Intermediate",
+    "lessons": 30,
+    "projects": 4,
+    "description": "Build iPhone applications using Swift, UIKit basics, and app development workflows for iOS.",
+    "img": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=400",
+    "lessonsList": [
+      {
+        "title": "Swift Essentials",
+        "desc": "Syntax, variables, functions, control flow."
+      },
+      {
+        "title": "UIKit & Views",
+        "desc": "Buttons, labels, and layouts."
+      },
+      {
+        "title": "Navigation Controller",
+        "desc": "Push/pop screens and segues."
+      },
+      {
+        "title": "TableViews",
+        "desc": "Lists and dynamic content."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Blockchain Technology",
+    "subtitle": "Learn decentralized digital systems",
+    "cat": "Dev",
+    "price": 2199,
+    "duration": "9 Weeks",
+    "level": "Advanced",
+    "lessons": 34,
+    "projects": 4,
+    "description": "Understand blockchain concepts, smart contracts, distributed systems, and practical use cases.",
+    "img": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400",
+    "lessonsList": [
+      {
+        "title": "Blockchain Basics",
+        "desc": "Blocks, chains, and consensus."
+      },
+      {
+        "title": "Cryptography Overview",
+        "desc": "Hashes, keys, digital signatures."
+      },
+      {
+        "title": "Smart Contracts",
+        "desc": "Code on chain and token basics."
+      },
+      {
+        "title": "Use Cases",
+        "desc": "Supply chain, DeFi, NFTs."
+      }
+    ]
+  },
+
+  {
+    "id": 15,
+    "title": "Artificial Intelligence Basics",
+    "subtitle": "Explore smart automation and AI concepts",
+    "cat": "Data",
+    "price": 1999,
+    "duration": "10 Weeks",
+    "level": "Advanced",
+    "lessons": 38,
+    "projects": 5,
+    "description": "Learn AI fundamentals, problem solving, intelligent systems, and how AI is used in real applications.",
+    "img": "https://images.unsplash.com/photo-1661956601036-bb03102333d4?w=400",
+    "lessonsList": [
+      {
+        "title": "AI Intro",
+        "desc": "Agents, environments, and goals."
+      },
+      {
+        "title": "Search Algorithms",
+        "desc": "BFS, DFS, and A* basics."
+      },
+      {
+        "title": "Knowledge Representation",
+        "desc": "Logic, rules, graphs."
+      },
+      {
+        "title": "AI in Practice",
+        "desc": "Chatbots, recommendation systems."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "DevOps & CI/CD Pipeline",
+    "subtitle": "Improve deployment and delivery workflow",
+    "cat": "Cloud",
+    "price": 1699,
+    "duration": "7 Weeks",
+    "level": "Intermediate",
+    "lessons": 28,
+    "projects": 4,
+    "description": "Discover automation, deployment pipelines, CI/CD, container basics, and modern DevOps practices.",
+    "img": "https://images.unsplash.com/photo-1618401471353-0b9a30b353ef?w=400",
+    "lessonsList": [
+      {
+        "title": "CI/CD Concepts",
+        "desc": "Introduction to Continuous Integration and Delivery."
+      },
+      {
+        "title": "Git & GitHub Workflows",
+        "desc": "Branching, pull requests, and merge strategies."
+      },
+      {
+        "title": "Jenkins Pipeline",
+        "desc": "Build, test, and deploy automation."
+      },
+      {
+        "title": "Docker Basics",
+        "desc": "Containers, images, and simple deployments."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Financial Modeling",
+    "subtitle": "Build structured financial analysis skills",
+    "cat": "Finance",
+    "price": 999,
+    "duration": "6 Weeks",
+    "level": "Intermediate",
+    "lessons": 24,
+    "projects": 3,
+    "description": "Understand forecasting, valuation basics, spreadsheets, and financial decision-making techniques.",
+    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400",
+    "lessonsList": [
+      {
+        "title": "Spreadsheets & Basics",
+        "desc": "Excel/Google Sheets, formulas, and tables."
+      },
+      {
+        "title": "Financial Statements",
+        "desc": "Income, balance sheet, cash flow overview."
+      },
+      {
+        "title": "Forecasting Revenue",
+        "desc": "Growth assumptions and projections."
+      },
+      {
+        "title": "Valuation Models",
+        "desc": "DCF, multiples, and simple valuations."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Content Writing Strategy",
+    "subtitle": "Write content that engages and converts",
+    "cat": "Marketing",
+    "price": 499,
+    "duration": "4 Weeks",
+    "level": "Beginner",
+    "lessons": 16,
+    "projects": 2,
+    "description": "Learn blog writing, SEO writing, content planning, and strategy for websites and social platforms.",
+    "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400",
+    "lessonsList": [
+      {
+        "title": "Writing Basics",
+        "desc": "Clarity, grammar, and tone of voice."
+      },
+      {
+        "title": "Blog Post Structure",
+        "desc": "Headlines, intros, conclusions."
+      },
+      {
+        "title": "SEO Writing",
+        "desc": "Keywords, titles, meta descriptions."
+      },
+      {
+        "title": "Social Media Copy",
+        "desc": "Captions, hooks, calls to action."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Project Management Professional",
+    "subtitle": "Plan and deliver work efficiently",
+    "cat": "Business",
+    "price": 1299,
+    "duration": "7 Weeks",
+    "level": "Intermediate",
+    "lessons": 26,
+    "projects": 3,
+    "description": "Learn planning, task control, communication, and project delivery fundamentals for business success.",
+    "img": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400",
+    "lessonsList": [
+      {
+        "title": "Project Planning",
+        "desc": "Goals, scope, timelines, and milestones."
+      },
+      {
+        "title": "Task Management",
+        "desc": "WBS, Gantt, and to‑do lists."
+      },
+      {
+        "title": "Risk & Issues",
+        "desc": "Identification, analysis, and mitigation."
+      },
+      {
+        "title": "Stakeholder Communication",
+        "desc": "Reports, meetings, and updates."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Figma Prototyping Workshop",
+    "subtitle": "Design and prototype interfaces faster",
+    "cat": "Design",
+    "price": 699,
+    "duration": "5 Weeks",
+    "level": "Beginner",
+    "lessons": 20,
+    "projects": 3,
+    "description": "Create interactive prototypes, design screens, and develop modern workflows using Figma.",
+    "img": "https://images.unsplash.com/photo-1586717791821-3f44a563daae?w=400",
+    "lessonsList": [
+      {
+        "title": "Figma Basics",
+        "desc": "Frames, layers, and basic tools."
+      },
+      {
+        "title": "Designing Screens",
+        "desc": "App and web page layouts."
+      },
+      {
+        "title": "Linking Frames",
+        "desc": "Clickable prototypes and flows."
+      },
+      {
+        "title": "Interactive Prototypes",
+        "desc": "Transitions, animations, and sharing."
+      }
+    ]
+  }
+]
